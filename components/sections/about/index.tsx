@@ -181,82 +181,60 @@ const TEAM = [
     bio: 'Coordinates fieldwork, interviews, and documentary planning with a strong focus on community trust.',
     image: UNSPLASH_IMAGES.angel,
   },
-
 ]
-// ─── Leadership ───────────────────────────────────────
 
 const BOARD = [
-  {
-    name: 'Asaph Bimila',
-    role: 'Chairperson & Founder',
-    image: UNSPLASH_IMAGES.joshua,
-  },
-  {
-    name: 'Akubu Paulo',
-    role: 'Excutive Secretary',
-    image: UNSPLASH_IMAGES.akubu,
-  },
-  {
-    name: 'Yufemia Marco',
-    role: 'Accountant',
-    image: UNSPLASH_IMAGES.yufemia,
-  },
-  {
-    name: 'Joshua Israel',
-    role: 'Member',
-    image: UNSPLASH_IMAGES.joshua2,
-  },
-  {
-    name: 'Josephina Lugegela',
-    role: 'Member',
-    image: UNSPLASH_IMAGES.josephina,
-  },  
+  { name: 'Asaph Bimila',       role: 'Chairperson & Founder', image: UNSPLASH_IMAGES.joshua },
+  { name: 'Akubu Paulo',        role: 'Executive Secretary',   image: UNSPLASH_IMAGES.akubu },
+  { name: 'Yufemia Marco',      role: 'Accountant',            image: UNSPLASH_IMAGES.yufemia },
+  { name: 'Joshua Israel',      role: 'Member',                image: UNSPLASH_IMAGES.joshua2 },
+  { name: 'Josephina Lugegela', role: 'Member',                image: UNSPLASH_IMAGES.josephina },
 ]
 
 export function LeadershipSection() {
   return (
     <section className="section-py bg-white" aria-labelledby="team-heading">
       <div className="container-site">
-        <div className="flex flex-col items-center gap-12">
-          <SectionTitle
-            eyebrow="The Team"
-            title="The team behind the camera"
-            subtitle="A small team with a shared passion for Tanzania, truth, and storytelling."
-            id="team-heading"
-          />
+        <div className="flex flex-col items-center gap-20">
+          <div className="flex flex-col items-center gap-12 w-full">
+            <SectionTitle
+              eyebrow="The Team"
+              title="The team behind the camera"
+              subtitle="A small team with a shared passion for Tanzania, truth, and storytelling."
+              id="team-heading"
+            />
 
-          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={viewport}
-            className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 w-full max-w-6xl mx-auto">
-            {TEAM.map((member, i) => (
-              <motion.div
-                key={member.name}
-                variants={fadeInUp}
-                custom={i}
-                className="group flex flex-col overflow-hidden rounded-3xl border border-gray-100 bg-gradient-to-b from-white to-gray-50 p-6 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-card-hover"
-              >
-                <div className="relative mx-auto mb-6 h-28 w-28 overflow-hidden rounded-full ring-4 ring-gray-100 transition-all duration-300 group-hover:ring-gold-400/40">
+            <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={viewport}
+              className="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full max-w-4xl mx-auto">
+              {TEAM.map((member, i) => (
+                <motion.article
+                  key={member.name}
+                  variants={fadeInUp}
+                  custom={i}
+                  className="group relative aspect-[4/5] overflow-hidden rounded-3xl bg-navy-800 shadow-card ring-1 ring-black/5 transition-all duration-500 hover:-translate-y-2 hover:shadow-card-hover hover:ring-gold-400/60"
+                >
                   <Image
                     src={member.image}
                     alt={member.name}
                     fill
-                    className="object-cover grayscale transition-all duration-500 group-hover:grayscale-0"
-                    sizes="112px"
+                    className="object-cover object-top grayscale-[30%] transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
+                    sizes="(max-width:640px) 100vw, 400px"
                   />
-                </div>
-
-                <div className="flex flex-col items-center text-center gap-3">
-                  <div className="flex flex-col gap-1">
-                    <h3 className="font-heading font-semibold text-navy-800 text-lg">{member.name}</h3>
-                    <p className="text-gold-400 text-xs font-semibold font-heading uppercase tracking-[0.2em]">{member.role}</p>
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-800 via-navy-800/40 to-transparent" />
+                  <span className="absolute left-0 top-0 h-1 w-0 bg-gold-400 transition-all duration-500 group-hover:w-full" />
+                  <div className="absolute inset-x-0 bottom-0 p-6">
+                    <p className="text-gold-400 text-[11px] font-semibold font-heading uppercase tracking-[0.2em]">{member.role}</p>
+                    <h3 className="mt-1 font-heading font-bold text-white text-xl leading-tight">{member.name}</h3>
+                    <p className="max-h-0 overflow-hidden text-sm leading-relaxed text-white/80 opacity-0 transition-all duration-500 group-hover:mt-3 group-hover:max-h-40 group-hover:opacity-100">
+                      {member.bio}
+                    </p>
                   </div>
-                  <div className="h-px w-12 bg-gradient-to-r from-transparent via-gold-400/60 to-transparent" />
-                  <p className="text-gray-500 text-sm leading-relaxed">{member.bio}</p>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
+                </motion.article>
+              ))}
+            </motion.div>
+          </div>
 
-          <div className="w-full max-w-6xl mx-auto flex flex-col items-center gap-8">
+          <div className="w-full max-w-6xl mx-auto flex flex-col items-center gap-12">
             <SectionTitle
               eyebrow="Board"
               title="The board behind the mission"
@@ -265,37 +243,33 @@ export function LeadershipSection() {
             />
 
             <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={viewport}
-              className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 w-full">
+              className="flex flex-wrap justify-center gap-6 w-full">
               {BOARD.map((member, i) => (
-                <motion.div
+                <motion.article
                   key={member.name}
                   variants={fadeInUp}
                   custom={i}
-                  className="flex flex-col overflow-hidden rounded-3xl border border-gray-100 bg-gray-50 p-6 shadow-sm"
+                  className="group relative aspect-[3/4] w-[calc(50%-0.75rem)] overflow-hidden rounded-2xl bg-navy-800 shadow-card ring-1 ring-black/5 transition-all duration-500 hover:-translate-y-2 hover:shadow-card-hover hover:ring-gold-400/60 md:w-[calc(33.333%-1rem)] lg:w-[calc(20%-1.2rem)]"
                 >
-                  <div className="relative mx-auto mb-6 h-24 w-24 overflow-hidden rounded-full ring-4 ring-gray-200">
-                    <Image
-                      src={member.image}
-                      alt={member.name}
-                      fill
-                      className="object-cover grayscale"
-                      sizes="96px"
-                    />
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top grayscale-[30%] transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
+                    sizes="(max-width:768px) 50vw, 20vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-800 via-navy-800/20 to-transparent" />
+                  <span className="absolute left-0 top-0 h-1 w-0 bg-gold-400 transition-all duration-500 group-hover:w-full" />
+                  <div className="absolute inset-x-0 bottom-0 p-4">
+                    <h3 className="font-heading font-bold text-white text-base leading-tight">{member.name}</h3>
+                    <p className="mt-1 text-gold-400 text-[10px] font-semibold font-heading uppercase tracking-[0.18em]">{member.role}</p>
                   </div>
-
-                  <div className="flex flex-col items-center text-center gap-2">
-                    <h3 className="font-heading font-semibold text-navy-800 text-lg">{member.name}</h3>
-                    <p className="text-gold-400 text-xs font-semibold font-heading uppercase tracking-[0.2em]">{member.role}</p>
-                  </div>
-                </motion.div>
+                </motion.article>
               ))}
             </motion.div>
           </div>
         </div>
       </div>
     </section>
-    
   )
 }
-
-export default AboutHero
