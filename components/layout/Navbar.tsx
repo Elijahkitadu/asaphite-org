@@ -8,13 +8,14 @@ import { Menu, X, Heart } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { NAV_ITEMS, SITE_NAME } from '@/lib/constants'
 import Button from '@/components/ui/Button'
+import LogoMark from '@/components/ui/LogoMark'
 import { useLockBodyScroll } from '@/hooks'
 
 function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" className="flex items-center gap-3 shrink-0 group" aria-label={`${SITE_NAME} home`}>
       <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-gold-400 to-yellow-500 shadow-gold transition-transform duration-300 group-hover:scale-105">
-        <Heart size={18} className="text-navy-800 fill-navy-800" />
+        <LogoMark size={22} />
       </div>
       <div className="flex flex-col leading-none">
         <span className={cn('font-heading font-bold text-sm tracking-tight', light ? 'text-white' : 'text-navy-800')}>The Asaphites</span>

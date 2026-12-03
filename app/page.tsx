@@ -1,3 +1,4 @@
+import TrustStrip from '@/components/sections/home/TrustStrip'
 import type { Metadata } from 'next'
 import SiteLayout from '@/components/layout/SiteLayout'
 import HeroSection from '@/components/sections/HeroSection'
@@ -20,6 +21,7 @@ export default function HomePage() {
       <FocusAreasSection />
       <FeaturedStorySection />
       <ImpactStatsSection />
+      <TrustStrip />
       <CTASection
         eyebrow="Get Involved"
         title="Want to support our work?"

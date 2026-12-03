@@ -48,6 +48,20 @@ export default function DonateDetails() {
           </p>
         </div>
 
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          {[
+            ['Films', 'Production, editing and equipment for new community stories.'],
+            ['Field visits', 'Transport and travel so our team can reach remote villages.'],
+            ['Follow-up', 'Connecting communities with partners who can help.'],
+          ].map(([t, d]) => (
+            <div key={t} className="rounded-2xl bg-white border border-gray-100 p-5 shadow-card">
+              <p className="font-heading font-semibold text-navy-800">{t}</p>
+              <p className="text-sm text-gray-500 mt-1 leading-relaxed">{d}</p>
+            </div>
+          ))}
+        </div>
+
         <div className="rounded-2xl bg-white border border-gray-100 shadow-card p-6 sm:p-8">
           <div className="flex items-center gap-3 mb-4">
             <Landmark size={20} className="text-gold-400" />
@@ -70,6 +84,10 @@ export default function DonateDetails() {
           </a>{' '}
           so we can thank you and confirm receipt.
         </p>
+        <div className="rounded-2xl bg-navy-800 text-center p-8">
+          <p className="font-heading font-bold text-white text-xl">Thank you for believing in these stories.</p>
+          <p className="text-white/65 text-sm mt-2">We will publish a simple report on how gifts were used.</p>
+        </div>
       </div>
     </section>
   )
