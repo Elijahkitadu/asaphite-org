@@ -1,8 +1,7 @@
-import VideoGallery from '@/components/sections/stories/VideoGallery'
 import type { Metadata } from 'next'
 import SiteLayout from '@/components/layout/SiteLayout'
 import PageHero from '@/components/shared/PageHero'
-import StoriesGrid from '@/components/sections/stories/StoriesGrid'
+import StoriesAndFilms from '@/components/sections/stories/StoriesAndFilms'
 import CTASection from '@/components/sections/CTASection'
 import { UNSPLASH_IMAGES } from '@/lib/constants'
 
@@ -21,8 +20,7 @@ export default function StoriesPage() {
         image={UNSPLASH_IMAGES.wamasai}
         imageAlt="Documentary crew with community members in Tanzania"
       />
-      <StoriesGrid />
-      <VideoGallery />
+      <StoriesAndFilms />
       <CTASection
         eyebrow="Be the Change"
         title="A story without action is just a memory."
