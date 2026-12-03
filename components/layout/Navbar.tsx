@@ -46,7 +46,7 @@ function MobileMenu({ open, onClose, pathname }: { open: boolean; onClose: () =>
               ))}
             </nav>
             <div className="p-6 border-t border-white/10">
-              <Button href="/contact" variant="primary" size="lg" fullWidth>Get in Touch</Button>
+              <Button href="/donate" variant="primary" size="lg" fullWidth>Donate</Button>
             </div>
           </motion.div>
         </>
@@ -96,7 +96,7 @@ function NavbarInner() {
               ))}
             </nav>
             <div className="hidden lg:flex items-center gap-3">
-              <Button href="/contact" variant="primary" size="sm">Get in Touch</Button>
+              <Button href="/donate" variant="primary" size="sm">Donate</Button>
             </div>
             <button onClick={() => setMobileOpen(true)} className={cn('lg:hidden p-2 rounded-lg transition-colors', light ? 'text-white/80 hover:text-white hover:bg-white/10' : 'text-navy-800 hover:bg-navy-800/8')} aria-label="Open menu" aria-expanded={mobileOpen}>
               <Menu size={22} />

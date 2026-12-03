@@ -7,7 +7,7 @@ export const SITE_URL         = process.env.NEXT_PUBLIC_SITE_URL || 'https://the
 export const SITE_EMAIL       = 'info@theasaphitesfoundation.org'
 export const SITE_PHONE       = '+255 767 069 313'
 export const SITE_WHATSAPP    = '+255767069313'
-export const SITE_LOCATION    = `Kwa mwanajeshi street, nearby Mashariki street,
+export const SITE_LOCATION = 'Mashariki Street, Muriet Ward, Arusha District, Arusha Region, Tanzania · P.O. Box 3013, Arusha, Tanzania'
 Arumeuru District - Arusha Region\n
 ,
 P.O BOX 3013\n

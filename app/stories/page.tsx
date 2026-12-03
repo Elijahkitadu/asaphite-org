@@ -1,3 +1,4 @@
+import VideoGallery from '@/components/sections/stories/VideoGallery'
 import type { Metadata } from 'next'
 import SiteLayout from '@/components/layout/SiteLayout'
 import PageHero from '@/components/shared/PageHero'
@@ -21,6 +22,7 @@ export default function StoriesPage() {
         imageAlt="Documentary crew with community members in Tanzania"
       />
       <StoriesGrid />
+      <VideoGallery />
       <CTASection
         eyebrow="Be the Change"
         title="A story without action is just a memory."
