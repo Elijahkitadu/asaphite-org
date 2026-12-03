@@ -119,6 +119,6 @@ export const UNSPLASH_IMAGES = {
   akubu:         'images/akubu.jpeg',
   joshua2:       'images/joshua.jpeg',
   josephina:     'images/josephina.jpg',
-  yufemia:       'images/yufemia.jpeg',
+  yufemia:       'images/yufemia.jpg',
   actionp1:       'images/joshuainaction.jpeg',
 }
