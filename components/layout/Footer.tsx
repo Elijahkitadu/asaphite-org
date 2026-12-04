@@ -75,8 +75,13 @@ export default function Footer() {
               <a href={`tel:${SITE_PHONE}`} className="flex items-center gap-2 hover:text-gold-400 transition-colors">
                 <Phone size={15} />{SITE_PHONE}
               </a>
-              <span className="flex items-center gap-2">
-                <MapPin size={15} />{SITE_LOCATION}
+              <span className="flex items-start gap-2">
+                <MapPin size={15} className="mt-0.5 shrink-0" />
+                <span className="flex flex-col leading-relaxed">
+                  <span>Mashariki Street, Muriet Ward</span>
+                  <span>Arusha District</span>
+                  <span>P.O. Box 3013, Arusha, Tanzania</span>
+                </span>
               </span>
             </div>
 

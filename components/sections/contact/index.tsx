@@ -91,14 +91,14 @@ export function ContactContent() {
                 { icon: <Mail size={20} />,          label: 'Email',    value: SITE_EMAIL,    href: `mailto:${SITE_EMAIL}`,          note: 'We reply within 24–48 hours'           },
                 { icon: <Phone size={20} />,         label: 'Phone',    value: SITE_PHONE,    href: `tel:${SITE_PHONE}`,             note: 'Mon–Fri, 9am–5pm EAT'                 },
                 { icon: <MessageCircle size={20} />, label: 'WhatsApp', value: SITE_PHONE,    href: `https://wa.me/${SITE_WHATSAPP}`, note: 'Fastest way to reach us'              },
-                { icon: <MapPin size={20} />,        label: 'Location', value: SITE_LOCATION, href: undefined,                       note: 'Tanzania-based, field trips nationwide' },
+                { icon: <MapPin size={20} />,        label: 'Location', value: 'Mashariki Street, Muriet Ward\nArusha District\nP.O. Box 3013, Arusha, Tanzania', href: undefined,                       note: 'Tanzania-based, field trips nationwide' },
               ].map(item => (
                 <motion.div key={item.label} variants={fadeInUp} className="flex gap-4">
                   <div className="flex items-center justify-center w-11 h-11 rounded-xl bg-gold-400/10 text-gold-400 shrink-0">{item.icon}</div>
                   <div className="flex flex-col gap-0.5">
                     <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider font-heading">{item.label}</span>
                     {item.href ? <a href={item.href} className="text-navy-800 font-medium text-sm hover:text-gold-400 transition-colors">{item.value}</a>
-                      : <span className="text-navy-800 font-medium text-sm">{item.value}</span>}
+                      : <span className="text-navy-800 font-medium text-sm whitespace-pre-line leading-relaxed">{item.value}</span>}
                     <span className="text-gray-400 text-xs">{item.note}</span>
                   </div>
                 </motion.div>
