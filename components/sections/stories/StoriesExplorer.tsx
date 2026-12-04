@@ -106,6 +106,10 @@ export default function StoriesExplorer({ items }: { items: Item[] }) {
           {filtered.map((item) => <Card key={item.id} item={item} />)}
         </div>
 
+        <p className="text-center text-sm text-gray-400">
+          Two more films, from Arusha and Iringa, are on the way. Follow us on YouTube and Instagram to see them first.
+        </p>
+
         {filtered.length === 0 && (
           <div className="py-20 text-center text-gray-400">
             <p className="font-heading text-lg">Nothing here yet.</p>

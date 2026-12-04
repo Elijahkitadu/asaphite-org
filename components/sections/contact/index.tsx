@@ -36,9 +36,7 @@ const INQUIRY_TYPES = [
 ]
 
 const SOCIAL_LIST = [
-  { href: SOCIAL_LINKS.facebook,  icon: <Facebook  size={18} />, label: 'Facebook',  handle: '@asaphitesfoundation' },
-  { href: SOCIAL_LINKS.instagram, icon: <Instagram size={18} />, label: 'Instagram', handle: '@asaphitesfoundation' },
-  { href: SOCIAL_LINKS.twitter,   icon: <Twitter   size={18} />, label: 'Twitter',   handle: '@asaphitesfound'      },
+  { href: SOCIAL_LINKS.instagram, icon: <Instagram size={18} />, label: 'Instagram', handle: '@the_asaphites_foundation' },
   { href: SOCIAL_LINKS.youtube,   icon: <Youtube   size={18} />, label: 'YouTube',   handle: 'Asaphites Foundation' },
 ]
 

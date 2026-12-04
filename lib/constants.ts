@@ -7,7 +7,7 @@ export const SITE_URL         = process.env.NEXT_PUBLIC_SITE_URL || 'https://the
 export const SITE_EMAIL       = 'info@theasaphitesfoundation.org'
 export const SITE_PHONE       = '+255 767 069 313'
 export const SITE_WHATSAPP    = '+255767069313'
-export const SITE_LOCATION = 'Mashariki Street, Muriet Ward, Arusha District, Arusha Region, Tanzania · P.O. Box 3013, Arusha, Tanzania'
+export const SITE_LOCATION = 'Mashariki Street, Muriet Ward, Arusha District · P.O. Box 3013, Arusha, Tanzania'
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home',            href: '/'          },
@@ -21,7 +21,7 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const SOCIAL_LINKS = {
   facebook:  'https://facebook.com/theasaphitesfoundation',
-  instagram: 'https://instagram.com/theasaphitesfoundation',
+  instagram: 'https://www.instagram.com/the_asaphites_foundation',
   twitter:   'https://twitter.com/theasaphitesfound',
   youtube:   'https://youtube.com/@theasaphitesfoundation',
   linkedin:  'https://linkedin.com/company/theasaphites-foundation',

@@ -22,9 +22,7 @@ const FOOTER_LINKS = {
 }
 
 const SOCIALS = [
-  { href: SOCIAL_LINKS.facebook,  icon: <Facebook  size={18} />, label: 'Facebook'  },
   { href: SOCIAL_LINKS.instagram, icon: <Instagram size={18} />, label: 'Instagram' },
-  { href: SOCIAL_LINKS.twitter,   icon: <Twitter   size={18} />, label: 'Twitter'   },
   { href: SOCIAL_LINKS.youtube,   icon: <Youtube   size={18} />, label: 'YouTube'   },
 ]
 

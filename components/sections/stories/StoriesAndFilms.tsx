@@ -66,7 +66,7 @@ export default async function StoriesAndFilms() {
   return (
     <StoriesExplorer
       items={[...withFilm, ...writtenOnly].map((s) => ({
-        id: s.id, title: s.title, category: s.category, location: s.location,
+        id: s.id, title: s.videoId ? (videos.find((v) => v.id === s.videoId)?.title || s.title) : s.title, category: s.category, location: s.location,
         excerpt: s.excerpt, image: s.image, videoId: s.videoId,
         videoTitle: s.videoId ? videos.find((v) => v.id === s.videoId)?.title : undefined,
         isFilmOnly: extra.some((e) => e.id === s.id),
