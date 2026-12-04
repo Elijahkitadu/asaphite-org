@@ -70,20 +70,20 @@ function NavbarInner() {
   useEffect(() => { setMobileOpen(false) }, [pathname])
 
   const isHeroPage = ['/', '/about', '/stories'].includes(pathname)
-  const light = isHeroPage && !scrolled
+  const light = true
 
   return (
     <>
       <motion.header
         initial={false}
-        animate={scrolled ? 'scrolled' : 'top'}
+        animate="scrolled"
         variants={{
           top:     { backgroundColor: 'rgba(15,23,42,0)',    borderBottomColor: 'rgba(255,255,255,0)'    },
           scrolled:{ backgroundColor: 'rgba(15,23,42,0.92)', borderBottomColor: 'rgba(255,255,255,0.06)' },
         }}
         transition={{ duration: 0.3 }}
-        style={{ backdropFilter: scrolled ? 'blur(20px)' : 'none' }}
-        className={cn('fixed top-0 inset-x-0 z-[100] border-b transition-[border-color] duration-300', !scrolled && 'border-transparent')}
+        style={{ backdropFilter: 'blur(20px)' }}
+        className={cn('fixed top-0 inset-x-0 z-[100] border-b transition-[border-color] duration-300', false)}
         role="banner"
       >
         <div className="container-site">
