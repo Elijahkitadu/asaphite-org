@@ -28,7 +28,7 @@ export default function ImpactStatsSection() {
           </motion.div>
 
           <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={viewport}
-            className="grid grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+            className="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full">
             {IMPACT_STATS.map((stat) => (
               <div key={stat.label} className="flex flex-col items-center p-6 rounded-2xl bg-background border border-gray-100">
                 <AnimatedCounter

@@ -28,11 +28,10 @@ export const SOCIAL_LINKS = {
   vimeo:     '',
 }
 
-export const IMPACT_STATS = [
-  { label: 'Communities Visited', value: 4,   suffix: '',  description: 'Across Tanzania',        icon: 'map-pin',  order: 1 },
-  { label: 'Stories Documented',  value: 6,   suffix: '',  description: 'And counting',            icon: 'film',     order: 2 },
-  { label: 'Lives Reached',       value: 500, suffix: '+', description: 'Through our first films', icon: 'heart',    order: 3 },
-  { label: 'Partner Churches',    value: 3,   suffix: '',  description: 'In our network',          icon: 'building', order: 4 },
+export const IMPACT_STATS: Omit<ImpactStat, '_id'>[] = [
+  { label: 'Films Produced', value: 5, suffix: '', description: 'And two more on the way', icon: 'film',    order: 1 },
+  { label: 'Regions Filmed', value: 3, suffix: '', description: 'Singida, Manyara, Arusha', icon: 'map-pin', order: 2 },
+  { label: 'Registered NGO', value: 1, suffix: '', description: 'Reg. No. 00NGO/R/10116',   icon: 'building', order: 3 },
 ]
 
 export const DONATION_TIERS: DonationTier[] = [
@@ -45,7 +44,7 @@ export const DONATION_TIERS: DonationTier[] = [
 export const FOCUS_AREAS = [
   { id: 'water',     title: 'Clean Water',        description: 'Many Tanzanian communities still lack access to safe drinking water. We document their reality to help connect them with solutions.', icon: 'droplets',    color: 'blue',   href: '/stories', stat: 'Our first focus area' },
   { id: 'education', title: 'Education',          description: 'Overcrowded classrooms and absent teachers are common in rural Tanzania. Our films put a human face on the statistics.',              icon: 'book-open',   color: 'gold',   href: '/stories', stat: 'Documenting in 2025'  },
-  { id: 'healthcare',title: 'Healthcare',         description: 'Remote communities face enormous barriers to basic healthcare. We help tell those stories to reach people who can respond.',           icon: 'heart-pulse', color: 'green',  href: '/stories', stat: 'Coming soon'          },
+  { id: 'healthcare',title: 'Healthcare',         description: 'Remote communities face enormous barriers to basic healthcare. We help tell those stories to reach people who can respond.',           icon: 'heart-pulse', color: 'green',  href: '/stories', stat: 'Watch our film'          },
   { id: 'churches',  title: 'Church Communities', description: 'Local churches are often the backbone of Tanzanian communities. We partner with them as trusted mobilisation hubs.',                  icon: 'building-2',  color: 'purple', href: '/church',  stat: '3 partners so far'   },
 ]
 

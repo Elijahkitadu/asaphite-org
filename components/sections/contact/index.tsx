@@ -19,7 +19,7 @@ export function ContactHero() {
     <PageHero
       eyebrow="Contact Us"
       title="We would love to hear from you."
-      subtitle="We are a small team in Dar es Salaam. We read every message and reply personally."
+      subtitle="We are a small team in Arusha. We read every message and reply personally."
       image={UNSPLASH_IMAGES.community2}
       imageAlt="Our team in Tanzania"
       minHeight="min-h-[45vh]"

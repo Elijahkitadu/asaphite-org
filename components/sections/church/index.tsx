@@ -200,7 +200,7 @@ export function PartnerForm() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   {[
                     { id: 'churchName',  label: 'Church name *',    placeholder: 'Kanisa la Imani',     type: 'text',  full: false },
-                    { id: 'location',    label: 'Town / city *',    placeholder: 'Dodoma',              type: 'text',  full: false },
+                    { id: 'location',    label: 'Town / city *',    placeholder: 'Arusha',              type: 'text',  full: false },
                     { id: 'contactName', label: 'Your name *',      placeholder: 'Pastor John',         type: 'text',  full: false },
                     { id: 'phone',       label: 'Phone / WhatsApp *',placeholder: '+255 000 000 000',   type: 'tel',   full: false },
                     { id: 'email',       label: 'Email',            placeholder: 'pastor@church.co.tz', type: 'email', full: true  },
