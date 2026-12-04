@@ -28,7 +28,7 @@ export const SOCIAL_LINKS = {
   vimeo:     '',
 }
 
-export const IMPACT_STATS: Omit<ImpactStat, '_id'>[] = [
+export const IMPACT_STATS = [
   { label: 'Films Produced', value: 5, suffix: '', description: 'And two more on the way', icon: 'film',    order: 1 },
   { label: 'Regions Filmed', value: 3, suffix: '', description: 'Singida, Manyara, Arusha', icon: 'map-pin', order: 2 },
   { label: 'Registered NGO', value: 1, suffix: '', description: 'Reg. No. 00NGO/R/10116',   icon: 'building', order: 3 },
